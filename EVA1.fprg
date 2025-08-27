@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EVA1"/>
+        <attribute name="authors" value="osman"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 09:52:22 p. m."/>
+        <attribute name="created" value="b3NtYW47UENPU01BTjsyMDI1LTA4LTI2OzA5OjUxOjQxIHAuIG0uOzI1NDg="/>
+        <attribute name="edited" value="b3NtYW47UENPU01BTjsyMDI1LTA4LTI2OzA5OjUyOjIyIHAuIG0uOzE7MjY1Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;HOLA MUNDO&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
